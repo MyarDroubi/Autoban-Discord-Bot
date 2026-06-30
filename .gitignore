@@ -1,0 +1,5 @@
+.env
+*.env
+autobanbot.db
+__pycache__/
+*.pyc
